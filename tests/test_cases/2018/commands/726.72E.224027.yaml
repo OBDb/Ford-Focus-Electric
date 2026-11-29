@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     FOCUSEV_12V_AGE: 12144
   response: 72E0562402701FA
+- expected_values:
+    FOCUSEV_12V_AGE: 12192
+  response: 72E0562402701FC
