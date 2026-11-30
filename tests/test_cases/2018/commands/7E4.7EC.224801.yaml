@@ -1,11 +1,11 @@
 command_id: 7E4.7EC.224801
 test_cases:
 - expected_values:
-    FOCUSEV_HVBAT_SOC: 31.454
-  response: 7EC056248013D6F
+    FOCUSEV_HVBAT_SOC: 20.28
+  response: 7EC05624801279C
 - expected_values:
-    FOCUSEV_HVBAT_SOC: 34.814
-  response: 7EC0562480143FF
+    FOCUSEV_HVBAT_SOC: 27.646
+  response: 7EC0562480135FF
 - expected_values:
     FOCUSEV_HVBAT_SOC: 38.4
   response: 7EC056248014B00

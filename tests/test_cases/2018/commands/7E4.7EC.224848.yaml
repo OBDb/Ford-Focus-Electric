@@ -1,11 +1,11 @@
 command_id: 7E4.7EC.224848
 test_cases:
 - expected_values:
-    FOCUSEV_BAT_TO_EMPTY_KWH: 5
-  response: 7EC0562484809C4
+    FOCUSEV_BAT_TO_EMPTY_KWH: 3.336
+  response: 7EC056248480684
 - expected_values:
-    FOCUSEV_BAT_TO_EMPTY_KWH: 9.728
-  response: 7EC056248481300
+    FOCUSEV_BAT_TO_EMPTY_KWH: 5.12
+  response: 7EC056248480A00
 - expected_values:
     FOCUSEV_BAT_TO_EMPTY_KWH: 25.086
   response: 7EC0562484830FF
