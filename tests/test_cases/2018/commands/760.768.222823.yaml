@@ -7,8 +7,8 @@ test_cases:
     FOCUSEV_BRK_PDL_PCT: 2.55
   response: 7680562282300FF
 - expected_values:
-    FOCUSEV_BRK_PDL_PCT: 5.14
-  response: '768056228230202'
+    FOCUSEV_BRK_PDL_PCT: 10.25
+  response: '768056228230401'
 - expected_values:
     FOCUSEV_BRK_PDL_PCT: -0.17
   response: 76805622823FFEF
