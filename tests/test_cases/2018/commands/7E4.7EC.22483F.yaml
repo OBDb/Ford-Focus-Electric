@@ -4,5 +4,5 @@ test_cases:
     FOCUSEV_HVBAT_VAR_MOD_V: 0.005
   response: 7EC0562483F0005
 - expected_values:
-    FOCUSEV_HVBAT_VAR_MOD_V: 0.095
-  response: 7EC0562483F005F
+    FOCUSEV_HVBAT_VAR_MOD_V: 0.098
+  response: 7EC0562483F0062
