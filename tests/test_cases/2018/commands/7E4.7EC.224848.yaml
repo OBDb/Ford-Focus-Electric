@@ -7,8 +7,8 @@ test_cases:
     FOCUSEV_BAT_TO_EMPTY_KWH: 5.12
   response: 7EC056248480A00
 - expected_values:
-    FOCUSEV_BAT_TO_EMPTY_KWH: 25.086
-  response: 7EC0562484830FF
+    FOCUSEV_BAT_TO_EMPTY_KWH: 7.678
+  response: 7EC056248480EFF
 - expected_values:
     FOCUSEV_BAT_TO_EMPTY_KWH: 25.09
   response: 7EC056248483101
