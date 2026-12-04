@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220914
 test_cases:
 - expected_values:
-    FOCUSEV_APP1_V: 0.82129
-  response: '7E8056209140349'
+    FOCUSEV_APP1_V: 0.81836
+  response: '7E8056209140346'
 - expected_values:
     FOCUSEV_APP1_V: 0.99805
   response: 7E80562091403FE
