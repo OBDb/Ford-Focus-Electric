@@ -187,6 +187,10 @@
   "signals": [
     {"id": "FOCUSEV_PILOT_DUTY", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Control pilot duty cycle"}
   ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "DD81"}, "freq": 2,
+  "signals": [
+    {"id": "FOCUSEV_CHARGER_WAKE_CODE", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charger wake status code"}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4800"}, "freq": 5, "dbgfilter": { "to": 2017 },
   "signals": [
     {"id": "FOCUSEV_HVBAT_T", "path": "Battery", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "HV battery temperature"}
